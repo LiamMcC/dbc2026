@@ -1,0 +1,9 @@
+<%- include('../partials/header') -%>
+
+<ul>
+ <% arms.forEach(function(item) { %>
+    <li> <a href="<%= item.id %>" >Edit </a>Make:<%= item.Make %> Model:<%= item.Model %> Price: €<%= item.price %></li>
+ <% }); %> 
+</ul>
+
+<%- include('../partials/footer') -%>

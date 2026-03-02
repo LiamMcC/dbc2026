@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "Make": "Styer",
+        "Model": "AUG",
+        "price": 5
+    },
+    {
+        "id": 2,
+        "Make": "Armalite",
+        "Model": "AR18",
+        "price": "6"
+    },
+    {
+        "id": 3,
+        "Make": "Liam",
+        "Model": "11ew1",
+        "price": 999
+    },
+    {
+        "id": 4,
+        "Make": "Armalite",
+        "Model": "dshgsfhfdahd",
+        "price": 0
+    },
+    {
+        "id": 5,
+        "Make": "hdtetgddgdg",
+        "Model": "11ew1",
+        "price": 13456999
+    }
+]
